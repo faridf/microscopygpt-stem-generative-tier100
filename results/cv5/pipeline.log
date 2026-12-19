@@ -1,0 +1,85 @@
+=== Training Fold 0 | train=2524 val=631 epochs=110 ===
+  [F0] Ep  30/110 (364.4s) | tr=0.8464 (lat=0.1748 xy=0.0356)
+  [F0] Ep  60/110 (727.6s) | tr=0.6017 (lat=0.0968 xy=0.0281)
+  [F0] Ep  90/110 (1085.2s) | tr=0.4730 (lat=0.0398 xy=0.0255)
+  [F0] Ep 110/110 (1323.6s) | tr=0.4680 (lat=0.0330 xy=0.0257)
+  Evaluating OOF Fold 0 (631 samples)...
+    Sampled 100/631 (71.6s)
+    Sampled 200/631 (139.9s)
+    Sampled 300/631 (208.9s)
+    Sampled 400/631 (280.1s)
+    Sampled 500/631 (346.3s)
+    Sampled 600/631 (417.1s)
+    Sampled 631/631 (438.1s)
+    Physics guidance done in 351.5s
+  [OOF Fold 0] a=0.0683 (med 0.0050) | b=0.0939 | c=0.1955 | g=0.603 | Z_acc=97.8%
+=== Training Fold 1 | train=2524 val=631 epochs=110 ===
+  [F1] Ep  30/110 (353.4s) | tr=0.8737 (lat=0.1713 xy=0.0369)
+  [F1] Ep  60/110 (706.1s) | tr=0.5954 (lat=0.0778 xy=0.0302)
+  [F1] Ep  90/110 (1063.5s) | tr=0.5020 (lat=0.0437 xy=0.0277)
+  [F1] Ep 110/110 (1307.4s) | tr=0.4610 (lat=0.0353 xy=0.0266)
+  Evaluating OOF Fold 1 (631 samples)...
+    Sampled 100/631 (74.5s)
+    Sampled 200/631 (152.7s)
+    Sampled 300/631 (225.8s)
+    Sampled 400/631 (299.5s)
+    Sampled 500/631 (372.6s)
+    Sampled 600/631 (444.8s)
+    Sampled 631/631 (467.7s)
+    Physics guidance done in 361.0s
+  [OOF Fold 1] a=0.0566 (med 0.0050) | b=0.0732 | c=0.2317 | g=0.535 | Z_acc=98.6%
+=== Training Fold 2 | train=2524 val=631 epochs=110 ===
+  [F2] Ep  30/110 (365.2s) | tr=0.8999 (lat=0.1916 xy=0.0376)
+  [F2] Ep  60/110 (730.8s) | tr=0.6085 (lat=0.0765 xy=0.0308)
+  [F2] Ep  90/110 (1106.7s) | tr=0.4978 (lat=0.0413 xy=0.0278)
+  [F2] Ep 110/110 (1356.2s) | tr=0.4731 (lat=0.0356 xy=0.0278)
+  Evaluating OOF Fold 2 (631 samples)...
+    Sampled 100/631 (74.6s)
+    Sampled 200/631 (148.6s)
+    Sampled 300/631 (219.6s)
+    Sampled 400/631 (291.4s)
+    Sampled 500/631 (363.7s)
+    Sampled 600/631 (436.2s)
+    Sampled 631/631 (459.2s)
+    Physics guidance done in 336.4s
+  [OOF Fold 2] a=0.0863 (med 0.0050) | b=0.0950 | c=0.2349 | g=0.640 | Z_acc=97.5%
+=== Training Fold 3 | train=2524 val=631 epochs=110 ===
+  [F3] Ep  30/110 (347.9s) | tr=0.9007 (lat=0.1976 xy=0.0362)
+  [F3] Ep  60/110 (695.5s) | tr=0.5848 (lat=0.0801 xy=0.0291)
+  [F3] Ep  90/110 (1041.8s) | tr=0.4837 (lat=0.0439 xy=0.0268)
+  [F3] Ep 110/110 (1272.4s) | tr=0.4723 (lat=0.0371 xy=0.0262)
+  Evaluating OOF Fold 3 (631 samples)...
+    Sampled 100/631 (73.7s)
+    Sampled 200/631 (145.6s)
+    Sampled 300/631 (218.2s)
+    Sampled 400/631 (293.0s)
+    Sampled 500/631 (366.3s)
+    Sampled 600/631 (440.1s)
+    Sampled 631/631 (462.9s)
+    Physics guidance done in 359.5s
+  [OOF Fold 3] a=0.0558 (med 0.0050) | b=0.0725 | c=0.2434 | g=0.656 | Z_acc=98.7%
+=== Training Fold 4 | train=2524 val=631 epochs=110 ===
+  [F4] Ep  30/110 (350.5s) | tr=0.8673 (lat=0.1741 xy=0.0377)
+  [F4] Ep  60/110 (701.7s) | tr=0.6050 (lat=0.0832 xy=0.0307)
+  [F4] Ep  90/110 (1059.8s) | tr=0.4689 (lat=0.0387 xy=0.0270)
+  [F4] Ep 110/110 (1297.7s) | tr=0.4766 (lat=0.0331 xy=0.0281)
+  Evaluating OOF Fold 4 (631 samples)...
+    Sampled 100/631 (72.1s)
+    Sampled 200/631 (144.9s)
+    Sampled 300/631 (215.9s)
+    Sampled 400/631 (287.5s)
+    Sampled 500/631 (359.8s)
+    Sampled 600/631 (430.5s)
+    Sampled 631/631 (452.4s)
+    Physics guidance done in 363.4s
+  [OOF Fold 4] a=0.0611 (med 0.0040) | b=0.0859 | c=0.2214 | g=0.732 | Z_acc=98.4%
+
+=== FULL 5-FOLD OOF (N=3155) === a=0.0656 (med 0.0050) | b=0.0841 | c=0.2254 | g=0.633 | Z_acc=98.2%
+
+=== Running 5-Fold Pure Generative Ensemble on Held-Out Test (N=352) ===
+    Sampled 100/352 (405.8s)
+    Sampled 200/352 (805.9s)
+    Sampled 300/352 (1189.4s)
+    Sampled 352/352 (1379.8s)
+    Physics guidance done in 306.1s
+=== Held-Out Test Complete in 1685.9s! Saved test_ens5_preds.json ===

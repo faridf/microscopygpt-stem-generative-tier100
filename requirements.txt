@@ -1,0 +1,12 @@
+# Training / inference (versions used on the Mac mini M4, macOS 15.5 arm64, Python from Anaconda)
+torch==2.5.1
+numpy==2.2.6
+scipy==1.15.3
+
+# Data preparation, submission packaging and evaluation (verification environment, Python 3.12)
+pandas==2.3.3
+pyarrow==26.0.1    # pandas parquet reader
+pillow==13.0.0     # decodes the PNG STEM images
+scikit-learn==1.10.0  # only KFold, to regenerate the 5-fold split
+jarvis-tools==2026.6.12
+pymatgen-core==2026.12.15  # provides pymatgen.analysis.structure_matcher
